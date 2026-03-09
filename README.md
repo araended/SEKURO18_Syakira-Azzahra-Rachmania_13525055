@@ -1,0 +1,1 @@
+# SEKURO18_Syakira-Azzahra-Rachmania_13525055
